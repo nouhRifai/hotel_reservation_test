@@ -9,7 +9,6 @@ public class Room {
     private RoomType roomType;
     private int roomPricePerNight;
     private final Instant createdAt;
-    private Instant updatedAt;
     private UUID currentVersionId;
 
     public Room(int roomNumber, RoomType roomType, int roomPricePerNight, UUID currentVersionId) {
@@ -18,7 +17,6 @@ public class Room {
         this.roomPricePerNight = roomPricePerNight;
         this.currentVersionId = currentVersionId;
         this.createdAt = Instant.now();
-        this.updatedAt = Instant.now();
     }
 
     public int getRoomNumber() {
@@ -31,7 +29,6 @@ public class Room {
 
     public void setCurrentVersionId(UUID currentVersionId) {
         this.currentVersionId = currentVersionId;
-        setUpdatedAt();
     }
 
     public UUID getCurrentVersionId() {
@@ -46,9 +43,6 @@ public class Room {
         this.roomPricePerNight = roomPricePerNight;
     }
 
-    public void setUpdatedAt() {
-        this.updatedAt = Instant.now();
-    }
 
     @Override
     public String toString() {

@@ -6,13 +6,11 @@ public class User {
     private final int userId;
     private int balance;
     private final Instant createdAt;
-    private final Instant updatedAt;
 
     public User(int userId, int balance) {
         this.userId = userId;
         this.balance = balance;
         this.createdAt = Instant.now();
-        this.updatedAt = Instant.now();
     }
 
     public int getUserId() {
