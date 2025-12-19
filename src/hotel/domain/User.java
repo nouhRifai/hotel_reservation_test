@@ -6,7 +6,7 @@ public class User {
     private final int userId;
     private int balance;
     private final Instant createdAt;
-    private Instant updatedAt;
+    private final Instant updatedAt;
 
     public User(int userId, int balance) {
         this.userId = userId;
